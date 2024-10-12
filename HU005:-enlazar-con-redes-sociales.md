@@ -1,7 +1,7 @@
-## 4.1.1 Inicio de sesión mediante correo electrónico y contraseña
-|Identificador|HU001|
+## 4.1.5 enlazar con redes sociales 
+|Identificador|HU005|
 |-----|-----|
-|Nombre| Inicio de sesión|
+|Nombre| enlazar con redes sociales|
 |Descripción| Como usuario registrado, quiero poder iniciar sesión utilizando mi correo electrónico y contraseña para acceder a mi cuenta y utilizar la plataforma|
 |Wireframe| ![Captura de pantalla 2024-10-10 215216](https://github.com/user-attachments/assets/643e8bcb-6758-44e9-aec7-b27cfec61621)
 |Criterios De Aceptación |1. El campo correo electrónico no puede estar vacio|

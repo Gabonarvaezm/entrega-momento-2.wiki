@@ -10,5 +10,10 @@
 
 ## plataforma en redes profesionales 
 
-Universidad cooperativa de Colombia campus Pasto
+ing.software 
 
+segundo semestre 
+
+ing.requisitos
+
+Universidad cooperativa de Colombia campus Pasto

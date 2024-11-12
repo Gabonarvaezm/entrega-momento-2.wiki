@@ -1,18 +1,18 @@
-# Entrega momento 2 
+# Entrega Proyecto final 
 
 ## INTEGRANTES
 
- Valeria Góngora valeria.gongora@campusucc.edu.co
+*  Valeria Góngora valeria.gongora@campusucc.edu.co
 
- Vanessa mena Vanessa.mena@campusucc.edu.co
+*  Vanessa Mena Vanessa.mena@campusucc.edu.co
 
- Gabriel Narváez gabriel.narvaezm@campusucc.edu.co
+*  Gabriel Narváez gabriel.narvaezm@campusucc.edu.co
 
-## plataforma en redes profesionales 
+## Plataforma en redes profesionales 
 
 ing.software 
 
-segundo semestre 
+Segundo semestre 
 
 ing.requisitos
 

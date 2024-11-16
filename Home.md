@@ -16,4 +16,4 @@ Segundo semestre
 
 ing.requisitos
 
-Universidad cooperativa de Colombia campus Pasto
+Universidad cooperativa de Colombia Campus Pasto
